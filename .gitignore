@@ -1,0 +1,16 @@
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.db
+build/
+# node
+node_modules/
+dist/
+*.tsbuildinfo
+# misc
+.env
+.DS_Store
