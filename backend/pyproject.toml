@@ -10,6 +10,8 @@ dependencies = [
   "pydantic>=2.6",
   "pydantic-settings>=2.2",
   "httpx>=0.27",
+  # fastapi's telemetry hook breaks with opentelemetry-api 1.46 (get_logger signature change)
+  "opentelemetry-api<1.46",
 ]
 
 [project.optional-dependencies]
